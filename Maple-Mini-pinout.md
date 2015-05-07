@@ -38,7 +38,7 @@
 | D32 | PB8 | X | 4_CH3 | X | X | X | Yes |
 | D33 | PB1 | CH9 | 3_CH4 | X | X | X | X |
 
-* D32 - on board button
+* D32 - on board button (The pin will read HIGH when the button is pressed.)
 * D33 - on board LED (PWM supported)
 
 * D23 - USB D+ line
