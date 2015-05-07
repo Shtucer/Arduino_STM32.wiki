@@ -39,5 +39,7 @@
 | D33 | PB1 | CH9 | 3_CH4 | X | X | X | X |
 
 * D32 - on board button
-* D33 - on board led
+* D33 - on board LED (PWM supported)
 
+* D23 - USB D+ line
+* D24 - USB D- line
